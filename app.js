@@ -43,14 +43,14 @@ if (window.matchMedia('(hover: none)').matches) {
   });
 }
 
-/* ── Food slider (auto-advance every 20 s) ──────────────── */
+/* ── Food slider (auto-advance every 7 s) ───────────────── */
 (function () {
   const slides   = document.querySelectorAll('.slide');
   const dots     = document.querySelectorAll('.dot');
   const progress = document.getElementById('sliderProgress');
   if (slides.length < 2) return;
 
-  const INTERVAL = 20000;
+  const INTERVAL = 7000;
   let current = 0;
   let timer;
 
@@ -66,11 +66,9 @@ if (window.matchMedia('(hover: none)').matches) {
 
   function animateProgress() {
     if (!progress) return;
-    progress.style.transition = 'none';
-    progress.style.width = '0%';
+    progress.style.animation = 'none';
     void progress.offsetWidth;
-    progress.style.transition = `width ${INTERVAL}ms linear`;
-    progress.style.width = '100%';
+    progress.style.animation = `sliderProgress ${INTERVAL}ms linear forwards`;
   }
 
   function goTo(n) {

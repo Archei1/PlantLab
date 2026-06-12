@@ -1065,7 +1065,7 @@ p  { font-size: clamp(0.93rem, 1.3vw, 1.06rem); line-height: 1.78; }
   display: block;
 }
 .slide.active img {
-  animation: kenBurns 20s ease-out forwards;
+  animation: kenBurns 7s ease-out forwards;
 }
 @keyframes kenBurns {
   from { transform: scale(1); }
@@ -1094,7 +1094,10 @@ p  { font-size: clamp(0.93rem, 1.3vw, 1.06rem); line-height: 1.78; }
   width: 0%;
   background: var(--c-accent-light);
   border-radius: 2px;
-  transition: width 0.1s linear;
+}
+@keyframes sliderProgress {
+  from { width: 0%; }
+  to   { width: 100%; }
 }
 
 .slider-dots {
