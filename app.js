@@ -43,14 +43,14 @@ if (window.matchMedia('(hover: none)').matches) {
   });
 }
 
-/* ── Food slider (auto-advance every 7 s) ───────────────── */
+/* ── Food slider (auto-advance every 5 s) ───────────────── */
 (function () {
   const slides   = document.querySelectorAll('.slide');
   const dots     = document.querySelectorAll('.dot');
   const progress = document.getElementById('sliderProgress');
   if (slides.length < 2) return;
 
-  const INTERVAL = 7000;
+  const INTERVAL = 5000;
   let current = 0;
   let timer;
 

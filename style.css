@@ -1065,7 +1065,7 @@ p  { font-size: clamp(0.93rem, 1.3vw, 1.06rem); line-height: 1.78; }
   display: block;
 }
 .slide.active img {
-  animation: kenBurns 7s ease-out forwards;
+  animation: kenBurns 5s ease-out forwards;
 }
 @keyframes kenBurns {
   from { transform: scale(1); }
