@@ -634,6 +634,103 @@ p  { font-size: clamp(0.93rem, 1.3vw, 1.06rem); line-height: 1.78; }
 }
 
 /* ═══════════════════════════════════════════════════════════
+   CHEESE FLAVORS
+═══════════════════════════════════════════════════════════ */
+#flavors {
+  padding: var(--sec) 0;
+  background: var(--c-bg);
+  border-top: 1px solid var(--c-border-light);
+}
+
+.flavors-header {
+  text-align: center;
+  margin-bottom: clamp(3rem, 6vw, 5rem);
+}
+.flavors-header .tag {
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+.flavors-header .tag::before { display: none; }
+.flavors-header h2 {
+  max-width: 20ch;
+  margin: 0 auto;
+}
+
+.flavors-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.flavor-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.flavor-card:hover {
+  transform: translateY(-6px);
+}
+
+.flavor-card-media {
+  aspect-ratio: 4 / 3;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+  transition: box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.flavor-card:hover .flavor-card-media {
+  box-shadow: 0 20px 56px rgba(26, 61, 8, 0.12);
+}
+.flavor-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.flavor-card-body {
+  padding: 0 0.5rem;
+}
+.flavor-card-name {
+  font-family: var(--ff-serif);
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-weight: 400;
+  color: var(--c-text);
+  margin-bottom: 0.85rem;
+  line-height: 1.2;
+}
+.flavor-card-detail {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--c-text-muted);
+  margin-bottom: 0.5rem;
+}
+.flavor-card-detail:last-child { margin-bottom: 0; }
+.flavor-card-detail strong {
+  font-weight: 500;
+  color: var(--c-green);
+}
+
+@media (max-width: 768px) {
+  .flavors-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(1.75rem, 4vw, 2.5rem);
+  }
+}
+
+@media (max-width: 520px) {
+  .flavors-grid {
+    grid-template-columns: 1fr;
+    max-width: 22rem;
+    margin: 0 auto;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
    EVENTS SECTION
 ═══════════════════════════════════════════════════════════ */
 #events {
