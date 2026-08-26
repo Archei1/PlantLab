@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://plantlab.com/sitemap.xml
+Sitemap: https://plantlabfood.com/sitemap.xml
